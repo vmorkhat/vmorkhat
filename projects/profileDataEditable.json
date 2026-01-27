@@ -1,6 +1,6 @@
 {
   "header": {
-    "greeting": "Hi there, stranger! &#128075;&#127995;",
+    "greeting": "Hi there, stranger!",
     "name": "My name is Valeria and this is my personal website portfolio.",
     "description": "I'm a full-Stack developer with 2+ years of experience in developing and maintaining web applications. Focused on writing maintainable software and supporting services throughout their lifecycle. Can deliver actual results without compromising code quality and development speed. Seeking an on-site or hybrid role to build and improve commercial software products."
   },
@@ -43,63 +43,71 @@
       }
     ]
   },
-  "experiences": [
-    {
-      "company": "sovity GmbH",
-      "location": "Dortmund, Germany, Full-time",
-      "position": "Full-Stack Developer",
-      "date": "October 2023 – November 2025",
-      "responsibilities": [
-        "Worked on 3 projects: legacy and new customer portals (750+ daily users) and the core sovereign data exchange platform based on Eclipse Dataspace Connector.",
-        "Improved legacy portal (Java/Spring): raised test coverage from 40% to 90%, optimized backend performance, resolved complex database issues. Led migration of the legacy portal and customer data to the new platform and technology stack.",
-        "Built and maintained a new portal as a Component Owner (Kotlin/Quarkus + JOOQ + Keycloak), handling releases, features, documentation, and integrations. The portal significantly reduced management operation time, improved performance, and lowered costs, enabling the company to scale effectively.",
-        "Worked on frontends using Vue.js, Next.js, and Angular; improved UX and established the company-wide preferred tech stack (t3 stack) later adopted in other projects.",
-        "Optimized the core data exchange platform’s unit tests, cutting CI pipeline time by 50%. Automated documentation for 15+ core app versions with versioned and scenario-based generation integrated into CI, improving maintainability.",
-        "Mentored developers from junior to full feature ownership; introduced regular feedback sessions and replaced unnecessary bureaucracy with pair programming to foster effective knowledge sharing."
+  "main": {
+    "experience": {
+      "entries": [
+        {
+          "company": "sovity GmbH",
+          "location": "Dortmund, Germany, Full-time",
+          "position": "Full-Stack Developer",
+          "date": "October 2023 – November 2025",
+          "responsibilities": [
+            "Worked on 3 projects: legacy and new customer portals (750+ daily users) and the core sovereign data exchange platform based on Eclipse Dataspace Connector.",
+            "Improved legacy portal (Java/Spring): raised test coverage from 40% to 90%, optimized backend performance, resolved complex database issues. Led migration of the legacy portal and customer data to the new platform and technology stack.",
+            "Built and maintained a new portal as a Component Owner (Kotlin/Quarkus + JOOQ + Keycloak), handling releases, features, documentation, and integrations. The portal significantly reduced management operation time, improved performance, and lowered costs, enabling the company to scale effectively.",
+            "Worked on frontends using Vue.js, Next.js, and Angular; improved UX and established the company-wide preferred tech stack (t3 stack) later adopted in other projects.",
+            "Optimized the core data exchange platform’s unit tests, cutting CI pipeline time by 50%. Automated documentation for 15+ core app versions with versioned and scenario-based generation integrated into CI, improving maintainability.",
+            "Mentored developers from junior to full feature ownership; introduced regular feedback sessions and replaced unnecessary bureaucracy with pair programming to foster effective knowledge sharing."
+          ]
+        },
+        {
+          "company": "Independent Software Development and GitHub Projects",
+          "date": "June 2022 – June 2023",
+          "responsibilities": [
+            "At the end of my bachelor's degree, after finishing an internship at PwC and working shortly as a marketing specialist, I decided to switch to IT, actively working on personal projects to boost my portfolio and gain work experience. Focused on backend web development, using various tools and technologies to build both simple websites and robust web applications."
+          ]
+        }
       ]
     },
-    {
-      "company": "Independent Software Development and GitHub Projects",
-      "date": "June 2022 – June 2023",
-      "responsibilities": [
-        "At the end of my bachelor's degree, after finishing an internship at PwC and working shortly as a marketing specialist, I decided to switch to IT, actively working on personal projects to boost my portfolio and gain work experience. Focused on backend web development, using various tools and technologies to build both simple websites and robust web applications."
+    "competitions": {
+      "entries": [
+        {
+          "title": "Java Foundations Junior Associate Certification (1Z0-811)",
+          "href": "https://catalog-education.oracle.com/pls/certview/sharebadge?id=76F4BC544177408C66FFE1F48808077BBF49274E21421ED672151CD45693BBF5"
+        },
+        {
+          "title": "Junction Helsinki 2024 Hackathon",
+          "description": "Participant team, developed a user-friendly mobile application using React Native for efficient and simple job searching and candidate selection.",
+          "href": "https://github.com/vmorkhat/react-native-aava"
+        },
+        {
+          "title": "Junction Budapest 2023 Hackathon",
+          "description": "Winner team, helped developing a portal solving a non-trivial algorithmic optimization problem while providing a clear and understandable UI.",
+          "href": "https://github.com/avmlds/junction-x-budapest"
+        }
+      ]
+    },
+    "education": {
+      "entries": [
+        {
+          "institution": "TU Dortmund University",
+          "location": "Dortmund, Germany",
+          "degree": "Master's degree, Computer Science",
+          "period": "October 2023 – ongoing"
+        },
+        {
+          "institution": "University of Potsdam",
+          "location": "Potsdam, Germany",
+          "degree": "Study abroad during Bachelor’s Degree",
+          "period": "September 2020 – February 2021"
+        },
+        {
+          "institution": "Saint Petersburg State University",
+          "location": "Saint Petersburg, Russia",
+          "degree": "Bachelor’s Degree, International Economics",
+          "period": "September 2018 – June 2022"
+        }
       ]
     }
-  ],
-  "competitions": [
-    {
-      "title": "Java Foundations Junior Associate Certification (1Z0-811)",
-      "href": "https://catalog-education.oracle.com/pls/certview/sharebadge?id=76F4BC544177408C66FFE1F48808077BBF49274E21421ED672151CD45693BBF5"
-    },
-    {
-      "title": "Junction Helsinki 2024 Hackathon",
-      "description": "Participant team, developed a user-friendly mobile application using React Native for efficient and simple job searching and candidate selection.",
-      "href": "https://github.com/vmorkhat/react-native-aava"
-    },
-    {
-      "title": "Junction Budapest 2023 Hackathon",
-      "description": "Winner team, helped developing a portal solving a non-trivial algorithmic optimization problem while providing a clear and understandable UI.",
-      "href": "https://github.com/avmlds/junction-x-budapest"
-    }
-  ],
-  "education": [
-    {
-      "institution": "TU Dortmund University",
-      "location": "Dortmund, Germany",
-      "degree": "Master's degree, Computer Science",
-      "period": "October 2023 – ongoing"
-    },
-    {
-      "institution": "University of Potsdam",
-      "location": "Potsdam, Germany",
-      "degree": "Study abroad during Bachelor’s Degree",
-      "period": "September 2020 – February 2021"
-    },
-    {
-      "institution": "Saint Petersburg State University",
-      "location": "Saint Petersburg, Russia",
-      "degree": "Bachelor’s Degree, International Economics",
-      "period": "September 2018 – June 2022"
-    }
-  ]
+  }
 }
