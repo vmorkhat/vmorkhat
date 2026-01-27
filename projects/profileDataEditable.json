@@ -1,4 +1,48 @@
 {
+  "header": {
+    "greeting": "Hi there, stranger! &#128075;&#127995;",
+    "name": "My name is Valeria and this is my personal website portfolio.",
+    "description": "I'm a full-Stack developer with 2+ years of experience in developing and maintaining web applications. Focused on writing maintainable software and supporting services throughout their lifecycle. Can deliver actual results without compromising code quality and development speed. Seeking an on-site or hybrid role to build and improve commercial software products."
+  },
+  "sidebar": {
+    "sections": [
+      {
+        "title": "Skills",
+        "entries": [
+          {
+            "name": "Programming Languages",
+            "content": "Java, Kotlin, JavaScript/TypeScript, Clojure."
+          },
+          {
+            "name": "Libraries and Frameworks",
+            "content": "Backend: Quarkus, Spring, JOOQ, Keycloak. Frontend: React (shadcn/ui, HeroUI, React Bits), Next.js, Vue.js, Angular."
+          },
+          {
+            "name": "Databases",
+            "content": "MySQL, PostgreSQL, MongoDB."
+          },
+          {
+            "name": "Other",
+            "content": "Docker, Git, Postman, GitHub Actions, Clean Code, TDD, REST, Functional Programming."
+          }
+        ]
+      },
+      {
+        "title": "Languages",
+        "entries": [
+          {
+            "content": "English: (C1+, IELTS 2022)"
+          },
+          {
+            "content": "German: (C1, Test DaF 2022)"
+          },
+          {
+            "content": "Russian: (native)"
+          }
+        ]
+      }
+    ]
+  },
   "experiences": [
     {
       "company": "sovity GmbH",
